@@ -5,6 +5,11 @@
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
 		<title>홀랑! 양말 마을</title>
 		<meta name="robots" content="noindex">
+		<script>(function(){var all=[],A=window.AudioContext||window.webkitAudioContext;if(!A)return;
+class C extends A{constructor(o){super(o);all.push(this)}}window.AudioContext=C;
+function wake(){if(!document.hidden)all.forEach(function(c){if(c.state!=="running"&&c.state!=="closed")c.resume().catch(function(){})})}
+["touchend","pointerup","click","keydown"].forEach(function(e){window.addEventListener(e,wake,{capture:true,passive:true})});window.addEventListener("pageshow",wake);
+document.addEventListener("visibilitychange",function(){if(document.hidden)all.forEach(function(c){if(c.state==="running")c.suspend().catch(function(){})});else wake()})})();</script>
 		<style>
 html, body, #canvas {
 	margin: 0;
@@ -115,7 +120,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":3851800,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":3851768,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
